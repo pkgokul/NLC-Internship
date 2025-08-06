@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loan Eligibility Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Loan Eligibility Predictor</h1>
+    <p class="subheading">Check if you qualify for a loan in seconds!</p>
+    <form id="eligibilityForm">
+      <div class="form-group">
+        <label for="income">Monthly Income (₹):</label>
+        <input type="number" id="income" required />
+      </div>
+      <div class="form-group">
+        <label for="loanAmount">Loan Amount (₹):</label>
+        <input type="number" id="loanAmount" required />
+      </div>
+      <div class="form-group">
+        <label for="creditScore">Credit Score (300 - 900):</label>
+        <input type="number" id="creditScore" min="300" max="900" required />
+      </div>
+      <div class="form-group">
+        <label for="employment">Employment Type:</label>
+        <select id="employment" required>
+          <option value="">Select</option>
+          <option value="salaried">Salaried</option>
+          <option value="self-employed">Self-Employed</option>
+          <option value="unemployed">Unemployed</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="existingLoans">Existing Monthly EMI (₹):</label>
+        <input type="number" id="existingLoans" required />
+      </div>
+      <button type="submit">Check Eligibility</button>
+    </form>
+    <div id="result" class="result-box"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
